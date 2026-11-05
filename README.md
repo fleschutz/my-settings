@@ -7,10 +7,12 @@ My Settings
 - [ ] **Git available?** If yes, execute in a terminal window: `cd ~; git clone https://github.com/fleschutz/my-settings`
 - [ ] **Otherwise,** download and extract this repo into the home folder (see green button above).
 
-📲 Basic Apps
---------------
+📲 Basic Applications
+----------------------
 - [ ] **On Windows:** Execute: `./uninstall-bloatware.ps1` and then: `./install-basic-apps.ps1`.
 - [ ] **On Linux:** Execute: `./install-basic-apps.sh`
+
+Afterward, add the most-used applications to the taskbar below.
 
 ☀️ Basic Look
 --------------
