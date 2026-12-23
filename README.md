@@ -45,6 +45,6 @@ Use these settings to be prepared when something interesting pops up:
 ------------
 Send your email feedback to: markus.fleschutz [at] gmail.com
 
-🤝 License & Copyright
------------------------
-This open source project is licensed under the MIT license. All trademarks are the property of their respective owners.
+🤝 License
+-----------
+*my-settings* is Free and Open Source under the permissive [MIT License](https://github.com/fleschutz/my-settings/blob/main/LICENSE). All trademarks are the property of their respective owners.
